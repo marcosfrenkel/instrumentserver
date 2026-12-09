@@ -8,6 +8,9 @@ instrumentserver.testing.dummy\_instruments.generic
 
    .. autosummary::
    
+      AnnotatedMethodsInstrument
+      DefaultValuesInstrument
+      DummyBroadcasterInstrument
       DummyChannel
       DummyInstrumentRandomNumber
       DummyInstrumentTimeout
